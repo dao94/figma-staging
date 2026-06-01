@@ -440,48 +440,44 @@ button{font-family:inherit;color:inherit;border:none;background:none;cursor:poin
 .rate-cap{font-size:11px;color:var(--muted);margin-bottom:18px;}
 
 /* gallery.css — overview board: all screens on one page */
-body{overflow:auto!important;
-  background:
-    radial-gradient(900px 500px at 85% -5%, #e9ecf5 0%, transparent 60%),
-    radial-gradient(800px 500px at 0% 100%, #eceae6 0%, transparent 55%),
-    #eef0f4 !important;}
+body{overflow:auto!important;}
 .g-wrap{min-height:100vh;padding:0 28px 60px;}
 .g-head{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
   gap:16px;padding:18px 4px 16px;margin-bottom:6px;
-  background:linear-gradient(180deg,#eef0f4 72%,rgba(238,240,244,0));}
+  background:linear-gradient(180deg,#08060f 70%,rgba(8,6,15,0));}
 .g-head .ttl{display:flex;align-items:center;gap:12px;}
 .g-head .mk{width:34px;height:34px;border-radius:10px;background:var(--grad-primary);
-  display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(124,92,255,.4);}
-.g-head h1{font-family:var(--font-display);font-size:18px;font-weight:800;color:#1a1726;}
-.g-head p{font-size:11.5px;color:#6b6480;margin-top:2px;}
+  display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(124,92,255,.5);}
+.g-head h1{font-family:var(--font-display);font-size:18px;font-weight:800;}
+.g-head p{font-size:11.5px;color:var(--muted);margin-top:2px;}
 .g-themes{display:flex;gap:8px;align-items:center;}
 .g-themes .sw{width:46px;height:30px;border-radius:9px;padding:0;position:relative;cursor:pointer;
-  background:#fff;border:1px solid rgba(0,0,0,.12);overflow:hidden;}
+  background:rgba(255,255,255,.05);border:1px solid var(--border);overflow:hidden;}
 .g-themes .sw span{position:absolute;inset:4px;border-radius:6px;}
 .g-themes .sw-aurora span{background:linear-gradient(120deg,#7c5cff,#e84bff,#22d3ee);}
 .g-themes .sw-spectrum span{background:linear-gradient(120deg,#22d3ee,#8b5cf6,#f472b6,#fbbf24);}
 .g-themes .sw-magic span{background:linear-gradient(120deg,#a855f7,#ec4899,#f5b942);}
-.g-themes .sw.on{border-color:#1a1726;box-shadow:0 0 0 1.5px rgba(26,23,38,.35);}
+.g-themes .sw.on{border-color:#fff;box-shadow:0 0 0 1.5px rgba(255,255,255,.5);}
 
 .g-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(184px,1fr));
   gap:26px 22px;align-items:start;}
 .g-sec{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:18px 0 2px;}
 .g-sec b{font-family:var(--font-display);font-size:12px;font-weight:800;letter-spacing:1.4px;
-  text-transform:uppercase;color:#3c3654;}
-.g-sec i{flex:1;height:1px;background:rgba(0,0,0,.1);}
+  text-transform:uppercase;color:#cfc7e6;}
+.g-sec i{flex:1;height:1px;background:rgba(255,255,255,.08);}
 .g-sec .dot{width:8px;height:8px;border-radius:50%;}
 
 .g-tile{display:flex;flex-direction:column;align-items:center;gap:9px;}
 .g-view{width:184px;height:398px;border-radius:30px;overflow:hidden;position:relative;flex-shrink:0;
-  background:var(--bg3);box-shadow:0 18px 40px rgba(40,30,70,.22),0 2px 8px rgba(40,30,70,.12),0 0 0 1px rgba(0,0,0,.06);
+  background:var(--bg3);box-shadow:0 14px 36px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.07);
   transition:transform .18s, box-shadow .18s;}
-.g-tile:hover .g-view{transform:translateY(-4px);box-shadow:0 26px 56px rgba(60,40,110,.3),0 0 0 1.5px rgba(124,92,255,.55);}
+.g-tile:hover .g-view{transform:translateY(-4px);box-shadow:0 22px 50px rgba(0,0,0,.6),0 0 0 1px rgba(124,92,255,.5);}
 .g-inner{width:390px;height:844px;position:relative;transform:scale(.4718);transform-origin:top left;}
 .g-cap{display:flex;align-items:baseline;gap:7px;text-align:center;max-width:184px;}
-.g-cap .n{font-family:ui-monospace,monospace;font-size:10px;color:#6b6480;
-  background:rgba(0,0,0,.06);padding:1px 6px;border-radius:5px;}
-.g-cap .l{font-size:12px;font-weight:600;color:#2b2740;}
-.g-cap .tag{font-size:8.5px;font-weight:800;color:#6b6480;border:1px solid rgba(0,0,0,.18);
+.g-cap .n{font-family:ui-monospace,monospace;font-size:10px;color:var(--muted);
+  background:rgba(255,255,255,.05);padding:1px 6px;border-radius:5px;}
+.g-cap .l{font-size:12px;font-weight:600;color:var(--text2);}
+.g-cap .tag{font-size:8.5px;font-weight:800;color:var(--muted);border:1px solid #2e2746;
   border-radius:4px;padding:1px 4px;letter-spacing:.3px;}
 </style>
 </head>
